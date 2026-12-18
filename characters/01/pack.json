@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "01",
+  "creator": {
+    "name": "User",
+    "url": "https://github.com/Misakago/langcore-live2d-studio"
+  },
+  "order": 100,
+  "accent": "#4FA8E8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.14,
+      "offsetY": 8
+    },
+    "collarTop": 0.312,
+    "lashBend": true
+  },
+  "license": "All rights reserved by the character creator",
+  "i18n": {
+    "zh-CN": {
+      "name": "01",
+      "studioTitle": "01 Studio",
+      "tagline": "潮汐守望者 · 30 件原生透明精模",
+      "featureHint": "银蓝长发与双臂独立物理，支持眨眼、AIUEO 口型与转头",
+      "keywords": "01 mio 潮汐 银发 蓝瞳 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "01",
+      "studioTitle": "01 Studio",
+      "tagline": "潮汐守望者 · 30 件原生透明精模",
+      "featureHint": "銀藍長髮與雙臂獨立物理，支援眨眼、AIUEO 口型與轉頭",
+      "keywords": "01 mio 潮汐 銀髮 藍瞳 換角色 switch character"
+    },
+    "en": {
+      "name": "01",
+      "studioTitle": "01 Studio",
+      "tagline": "Tide Keeper · 30 Native RGBA Parts",
+      "featureHint": "Flowing silver-blue hair and independent arms with blinking, AIUEO lip sync and head tracking",
+      "keywords": "01 mio tide keeper silver hair blue eyes switch character"
+    },
+    "ja": {
+      "name": "01",
+      "studioTitle": "01 Studio",
+      "tagline": "タイドキーパー · 30パーツ",
+      "featureHint": "銀青のロングヘアと両腕が揺れ、まばたき・口パク・頭部追従に対応",
+      "keywords": "01 mio 銀髪 青目 キャラ切替"
+    },
+    "ko": {
+      "name": "01",
+      "studioTitle": "01 Studio",
+      "tagline": "타이드 키퍼 · 30파츠",
+      "featureHint": "은청색 긴 머리와 양팔 물리, 눈 깜빡임 및 AIUEO 립싱크 지원",
+      "keywords": "01 mio 은발 파란눈 캐릭터 전환"
+    }
+  }
+}

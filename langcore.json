@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "characters": [
+    {
+      "id": "01",
+      "pack": "characters/01/pack.json"
+    }
+  ]
+}
